@@ -88,7 +88,7 @@ export function onSettingsChanged(
 ): void {
   browser.storage.onChanged.addListener((changes, areaName) => {
     if (areaName === 'sync' && changes.cursorSettings) {
-      callback(changes.cursorSettings.newValue);
+      callback({...DEFAULT_SETTINGS, ...(changes.cursorSettings.newValue ?? {})});
     }
   });
 }

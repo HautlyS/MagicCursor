@@ -1,5 +1,5 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import {createRoot, Root} from 'react-dom/client';
 import SplashCursor from './magic-mouse';
 import ParticleEffect from './effects/ParticleEffect';
 import { getSettings, onSettingsChanged, CursorSettings, EFFECT_NAMES } from '../utils/storage';
@@ -21,6 +21,10 @@ import { EffectType, EFFECT_CONFIG, ALL_EFFECTS } from './effects/types';
     document.body.appendChild(container);
   }
 
+  if (container.dataset.magicCursorRoot) return;
+  container.dataset.magicCursorRoot = '1';
+  const root: Root = createRoot(container);
+
   // Current effect ref for quick access
   let currentEffectType: EffectType = settings.effectType || 'fluid';
   let isEnabled = settings.enabled;
@@ -31,25 +35,24 @@ import { EffectType, EFFECT_CONFIG, ALL_EFFECTS } from './effects/types';
     isEnabled = currentSettings.enabled;
 
     if (!currentSettings.enabled) {
-      ReactDOM.render(<></>, container!);
+      root.render(<></>);
       return;
     }
 
     // Use particle effects for non-fluid effects
     if (currentEffectType !== 'fluid') {
       const effectConfig = EFFECT_CONFIG[currentEffectType] || EFFECT_CONFIG.fluid;
-      ReactDOM.render(
+      root.render(
         <ParticleEffect
           effectType={currentEffectType}
           colorScheme={effectConfig.colorScheme}
           splatRadius={currentSettings.splatRadius}
           splatForce={currentSettings.splatForce}
-        />,
-        container
+        />
       );
     } else {
       // Use WebGL fluid simulation for 'fluid' effect
-      ReactDOM.render(
+      root.render(
         <SplashCursor
           SIM_RESOLUTION={currentSettings.simResolution}
           DYE_RESOLUTION={currentSettings.dyeResolution}
@@ -63,8 +66,7 @@ import { EffectType, EFFECT_CONFIG, ALL_EFFECTS } from './effects/types';
           SHADING={currentSettings.shading}
           COLOR_UPDATE_SPEED={currentSettings.colorUpdateSpeed}
           TRANSPARENT={currentSettings.transparent}
-        />,
-        container
+        />
       );
     }
   };
