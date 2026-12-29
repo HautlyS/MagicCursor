@@ -9,7 +9,7 @@
     "128": "assets/icons/favicon-128.png"
   },
   "description": "Beautiful GPU-accelerated fluid trail that follows your mouse on every website",
-  "homepage_url": "https://github.com/magic-cursor/magic-cursor",
+  "homepage_url": "https://github.com/HautlyS/MagicCursor",
   "short_name": "Magic Cursor",
   "permissions": [
     "activeTab",

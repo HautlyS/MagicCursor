@@ -4,7 +4,7 @@
   "description": "Beautiful GPU-accelerated fluid trail that follows your mouse on every website",
   "private": true,
   "type": "module",
-  "repository": "https://github.com/magic-cursor/magic-cursor.git",
+  "repository": "https://github.com/HautlyS/MagicCursor.git",
   "author": {
     "name": "Magic Cursor Team",
     "email": "contact@magiccursor.io",

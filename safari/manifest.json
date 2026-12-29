@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Beautiful GPU-accelerated fluid trail that follows your mouse on every website",
   "author": "Magic Cursor Team",
-  "homepage_url": "https://github.com/magic-cursor/magic-cursor",
+  "homepage_url": "https://github.com/HautlyS/MagicCursor",
 
   "icons": {
     "48": "images/icon-48.png",

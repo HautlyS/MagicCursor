@@ -1,6 +1,9 @@
 import * as React from 'react';
-import ReactDOM from 'react-dom';
+import {createRoot} from 'react-dom/client';
 
 import Options from './Options';
 
-ReactDOM.render(<Options />, document.getElementById('options-root'));
+const container = document.getElementById('options-root');
+if (container) {
+  createRoot(container).render(<Options />);
+}

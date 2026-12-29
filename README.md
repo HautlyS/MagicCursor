@@ -6,7 +6,7 @@ Magic Cursor is a production-ready browser extension and desktop application tha
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
-[![Build Status](https://github.com/magic-cursor/magic-cursor/actions/workflows/build.yml/badge.svg)](https://github.com/magic-cursor/magic-cursor/actions)
+[![Build Status](https://github.com/HautlyS/MagicCursor/actions/workflows/build.yml/badge.svg)](https://github.com/HautlyS/MagicCursor/actions)
 
 ## ✨ Features
 
@@ -30,22 +30,22 @@ Magic Cursor is a production-ready browser extension and desktop application tha
 ### Desktop Apps (Recommended)
 
 #### Windows
-1. Download `Magic Cursor-x.x.x_x64.exe` from [Releases](https://github.com/magic-cursor/magic-cursor/releases)
+1. Download `Magic Cursor-x.x.x_x64.exe` from [Releases](https://github.com/HautlyS/MagicCursor/releases)
 2. Run the installer and follow the wizard
 
 #### macOS
-1. Download `Magic Cursor-x.x.x_aarch64.dmg` (Apple Silicon) or `Magic Cursor-x.x.x_x64.dmg` (Intel) from [Releases](https://github.com/magic-cursor/magic-cursor/releases)
+1. Download `Magic Cursor-x.x.x_aarch64.dmg` (Apple Silicon) or `Magic Cursor-x.x.x_x64.dmg` (Intel) from [Releases](https://github.com/HautlyS/MagicCursor/releases)
 2. Open the DMG file and drag Magic Cursor to Applications
 
 #### Linux
-1. Download `Magic Cursor_x.x.x_amd64.AppImage` from [Releases](https://github.com/magic-cursor/magic-cursor/releases)
+1. Download `Magic Cursor_x.x.x_amd64.AppImage` from [Releases](https://github.com/HautlyS/MagicCursor/releases)
 2. Make it executable: `chmod +x Magic\ Cursor_x.x.x_amd64.AppImage`
 3. Run the AppImage
 
 ### Browser Extensions
 
 #### Chrome / Edge / Brave / Opera
-1. Download the latest release from the [Releases page](https://github.com/magic-cursor/magic-cursor/releases)
+1. Download the latest release from the [Releases page](https://github.com/HautlyS/MagicCursor/releases)
 2. Unzip the downloaded file
 3. Open `chrome://extensions` (or `edge://extensions`, `opera://extensions`)
 4. Enable "Developer mode" (toggle in top right)
@@ -53,13 +53,13 @@ Magic Cursor is a production-ready browser extension and desktop application tha
 6. Select the `chrome` folder from the unzipped files
 
 #### Firefox
-1. Download the `.xpi` file from the [Releases page](https://github.com/magic-cursor/magic-cursor/releases)
+1. Download the `.xpi` file from the [Releases page](https://github.com/HautlyS/MagicCursor/releases)
 2. Open `about:addons`
 3. Click the gear icon and select "Install Add-on From File"
 4. Select the downloaded `.xpi` file
 
 #### Safari
-1. Download the Safari extension from the [Releases page](https://github.com/magic-cursor/magic-cursor/releases)
+1. Download the Safari extension from the [Releases page](https://github.com/HautlyS/MagicCursor/releases)
 2. Open Safari Preferences > Extensions
 3. Click "Install Extension" and select the downloaded file
 4. Enable the extension and grant necessary permissions
@@ -74,8 +74,8 @@ Magic Cursor is a production-ready browser extension and desktop application tha
 #### Setup
 ```bash
 # Clone the repository
-git clone https://github.com/magic-cursor/magic-cursor.git
-cd magic-cursor
+git clone https://github.com/HautlyS/MagicCursor.git
+cd MagicCursor
 
 # Install dependencies
 npm install
@@ -245,9 +245,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Support
 
-- 🐛 [Report a bug](https://github.com/magic-cursor/magic-cursor/issues)
-- 💡 [Request a feature](https://github.com/magic-cursor/magic-cursor/issues)
-- 📖 [Documentation](https://github.com/magic-cursor/magic-cursor/wiki)
+- 🐛 [Report a bug](https://github.com/HautlyS/MagicCursor/issues)
+- 💡 [Request a feature](https://github.com/HautlyS/MagicCursor/issues)
+- 📖 [Documentation](https://github.com/HautlyS/MagicCursor/wiki)
 
 ---
 

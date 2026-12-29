@@ -5,7 +5,7 @@ description = "Beautiful GPU-accelerated fluid trail that follows your mouse"
 authors = ["Magic Cursor Team"]
 license = "MIT"
 edition = "2021"
-repository = "https://github.com/magic-cursor/magic-cursor"
+repository = "https://github.com/HautlyS/MagicCursor"
 
 [lib]
 name = "magic_cursor_lib"
